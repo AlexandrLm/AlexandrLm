@@ -1,27 +1,120 @@
-### Hi, I'm Alexandr
+<div align="center">
 
-I build machine-learning systems and the apps around them. Most of my recent work is about running language models **directly on the device**: private, offline AI assistants for iPhone and Mac, where every token is generated locally.
+## Hi, I'm Alexandr 👋
 
-**Interests:** on-device inference and model compression · LLM agents and tool use · anomaly detection · explainable ML
+**I build machine-learning systems and the apps around them.**<br>
+Lately that means private, offline AI assistants for iPhone and Mac,<br>
+where every token is generated on the device.
+
+![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![MLX](https://img.shields.io/badge/MLX-000000?style=flat-square&logo=apple&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![SwiftUI](https://img.shields.io/badge/SwiftUI-0A84FF?style=flat-square&logo=swift&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+
+</div>
 
 ---
 
-#### Featured projects
+### ◉ Now building
 
-| Project | What it is | Stack |
-|---|---|---|
-| [**LamoMLX**](https://github.com/AlexandrLm/LamoMLX) | Private LLM chat for iOS and macOS on MLX. Streaming generation, tool calling, local memory with embeddings, image and PDF input, and a benchmark that compares six quantizations of the same model (4-bit to BF16) on speed, energy and quality. | Swift, MLX, SwiftUI |
-| [**Lamo**](https://github.com/AlexandrLm/Lamo) | Fully on-device AI assistant for iOS with two inference engines (Gemma via LiteRT-LM and Apple Foundation Models), agentic tools, long-term memory and automatic context compression based on real KV-cache usage. | Swift, LiteRT-LM, C++ |
-| [**AnomaLens 3.0**](https://github.com/AlexandrLm/AnomaLens3.0) | Multi-level anomaly detection for e-commerce data: a variational autoencoder, graph and time-series detectors combined into one weighted score, with SHAP attributions and LLM-written explanations. | PyTorch, scikit-learn, NetworkX, FastAPI, React |
-| [**Rune**](https://github.com/AlexandrLm/AiReader) | iOS reader for foreign-language books with context-aware AI translation that keeps the author's style, built on a custom CoreText / TextKit 2 rendering engine. | Swift, SwiftData, TextKit 2 |
-| [**EvolveAI**](https://github.com/AlexandrLm/Malter) | Conversational AI Telegram bot with long-term memory, a relationship model that adapts the bot's tone, voice replies and image understanding. Bot, API, PostgreSQL and Redis run as separate services with JWT auth, rate limiting, circuit breakers and Prometheus metrics. | Python, FastAPI, Gemini API, PostgreSQL, Redis, Docker |
-| [**testSim**](https://github.com/AlexandrLm/testSim) | Online-store simulator that generates normal and anomalous user behavior to test the AnomaLens detectors. | React, Node.js |
+<table>
+<tr>
+<td width="180" align="center" valign="middle">
+<a href="https://github.com/AlexandrLm/LamoMLX">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AlexandrLm/LamoMLX/main/docs/brand/readme-logo-dark.svg">
+  <img src="https://raw.githubusercontent.com/AlexandrLm/LamoMLX/main/docs/brand/readme-logo-light.svg" alt="lam" width="140">
+</picture>
+</a>
+</td>
+<td valign="top">
 
----
+**[LamoMLX](https://github.com/AlexandrLm/LamoMLX)**: a private LLM chat for
+iPhone, iPad and Mac on MLX Swift. It runs 32 quantizations of nine model
+families fully on device. It can answer questions about your documents with
+checked citations, and it has tool calling and vision input. The repo also
+includes a statistical benchmark of six quantizations of the same model, from
+4-bit to BF16.
 
-#### Tools
+`Swift` `MLX` `SwiftUI` `RAG` `on-device AI`
 
-**Languages:** Python · Swift · TypeScript · C++ · Kotlin · Java · C#
-**ML:** PyTorch · scikit-learn · MLX · LiteRT · Hugging Face · SHAP · NetworkX · pandas
-**LLM apps:** RAG · tool calling · embeddings and vector search · Ollama
-**Apps and backend:** SwiftUI · FastAPI · React · SQLAlchemy · Docker
+</td>
+</tr>
+</table>
+
+### ◉ Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+#### [Lamo](https://github.com/AlexandrLm/Lamo)
+An on-device AI assistant for iOS with two inference engines: Gemma via
+LiteRT-LM and Apple Foundation Models. It has agentic tools, long-term memory,
+and context compression driven by real KV-cache usage.
+
+`Swift` `LiteRT-LM` `C++`
+
+</td>
+<td width="50%" valign="top">
+
+#### [Rune](https://github.com/AlexandrLm/AiReader)
+An iOS reader for foreign-language books. Its AI translation uses the
+surrounding text and keeps the author's style. Pages are drawn by a custom
+CoreText / TextKit 2 engine.
+
+`Swift` `SwiftData` `TextKit 2`
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+#### [AnomaLens 3.0](https://github.com/AlexandrLm/AnomaLens3.0)
+Multi-level anomaly detection for e-commerce data. It combines a variational
+autoencoder with graph and time-series detectors into one score, and explains
+each finding with SHAP and LLM-written text. It is tested against
+[testSim](https://github.com/AlexandrLm/testSim), a store simulator that
+generates normal and anomalous user behavior.
+
+`PyTorch` `scikit-learn` `FastAPI` `React`
+
+</td>
+<td valign="top">
+
+#### [EvolveAI](https://github.com/AlexandrLm/Malter)
+A conversational Telegram bot with long-term memory and a relationship model
+that adapts its tone, plus voice replies and image understanding. It runs as
+separate services with JWT auth, rate limiting, circuit breakers and
+Prometheus metrics.
+
+`Python` `FastAPI` `Gemini` `PostgreSQL` `Redis`
+
+</td>
+</tr>
+</table>
+
+### ◉ What I work on
+
+- **On-device inference**: quantization, KV-cache budgets, and getting
+  small models to feel fast on a phone
+- **LLM apps**: retrieval with citations, tool calling, agents, and long
+  conversations
+- **Applied ML**: anomaly detection and explainable models
+
+<details>
+<summary><b>Full toolbox</b></summary>
+<br>
+
+| | |
+| :-- | :-- |
+| **Languages** | Python · Swift · TypeScript · C++ · Kotlin · Java · C# |
+| **ML** | PyTorch · scikit-learn · MLX · LiteRT · Hugging Face · SHAP · NetworkX · pandas |
+| **LLM apps** | RAG · tool calling · embeddings and vector search · Ollama |
+| **Apps & backend** | SwiftUI · FastAPI · React · SQLAlchemy · PostgreSQL · Redis · Docker |
+
+</details>
